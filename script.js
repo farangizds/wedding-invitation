@@ -9,7 +9,7 @@ button.addEventListener("click", () => {
     mainPage.style.display = "block";
 
     const music = document.getElementById("bgMusic");
-
+    
     music.play();
 
 });
