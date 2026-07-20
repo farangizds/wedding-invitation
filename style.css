@@ -1,0 +1,850 @@
+/* ==========================
+   GLOBAL STYLES
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #F8F4EE;
+    --text: #4F1D28;
+    --accent: #7A2E3A;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: "Manrope", sans-serif;
+    overflow-x: hidden;
+}
+/* ==========================
+   INTRO SCREEN
+========================== */
+
+.intro {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px;
+}
+
+.intro-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.line {
+    width: 1px;
+    height: 90px;
+    background: var(--text);
+
+    opacity: .35;
+
+    margin-bottom: 22px;
+}
+
+.heart {
+    font-size: 28px;
+    color: var(--accent);
+
+    margin-bottom: 20px;
+}
+
+.intro h1 {
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 52px;
+
+    line-height: 1.05;
+
+    font-weight: 500;
+
+    letter-spacing: 2px;
+
+    color: var(--text);
+
+    margin-bottom: 40px;
+}
+
+.open-btn {
+
+    width: 110px;
+    height: 110px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(79,29,40,.25);
+
+    background: transparent;
+
+    cursor: pointer;
+
+    transition: .35s;
+}
+
+.open-btn:hover {
+
+    transform: scale(1.05);
+
+    border-color: var(--accent);
+}
+
+.lock {
+
+    font-size: 38px;
+}
+
+.intro p {
+
+    margin-top: 28px;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    color: rgba(79,29,40,.75);
+}
+/* ==========================
+   BUTTON ANIMATION
+========================== */
+
+.open-btn {
+
+    transition: all .35s ease;
+}
+
+.open-btn:active {
+
+    transform: scale(.95);
+}
+/* ==========================
+   MAIN PAGE
+========================== */
+
+.main-page {
+    display: none;
+}
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero {
+    position: relative;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)),
+                url("hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-overlay {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero-date {
+    font-family: 'Manrope', sans-serif;
+    letter-spacing: 4px;
+    font-size: 13px;
+    color: rgba(255,255,255,.85);
+    margin-bottom: 30px;
+}
+
+.hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 72px;
+    color: white;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.hero-title span {
+    display: block;
+    font-size: 28px;
+    margin: 18px 0;
+    font-style: italic;
+}
+
+.scroll-down {
+    position: absolute;
+    bottom: 45px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.line {
+    width: 1px;
+    height: 70px;
+    background: rgba(255,255,255,.75);
+    margin: auto;
+}
+
+.scroll-down p {
+    margin-top: 18px;
+    font-size: 14px;
+    color: white;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width:768px) {
+
+    .hero {
+        background-position: center center;
+    }
+
+    .hero-title {
+        font-size: 58px;
+        margin-top: 80px;
+    }
+    .hero-title span {
+
+        font-size: 22px;
+
+        margin: 12px 0;
+
+    }
+
+    .hero-date {
+
+        font-size: 12px;
+
+        letter-spacing: 3px;
+
+    }
+
+    .scroll-down {
+
+        bottom: 35px;
+
+    }
+    .quran {
+    padding: 60px 25px;
+}
+
+.quran-arabic {
+    font-size: 34px;
+}
+
+.quran-text {
+    font-size: 28px;
+}
+
+.quran-source {
+    font-size: 12px;
+}
+.invitation{
+    padding: 80px 25px;
+}
+
+.invitation h2{
+    font-size: 38px;
+}
+
+.invite-text{
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.invite-bold{
+    font-size: 21px;
+}
+
+}
+/* ===========================
+   QURAN SECTION
+=========================== */
+
+.quran {
+    min-height: 100vh;
+    background: #f8f5ef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 30px;
+}
+
+.quran-content {
+    max-width: 700px;
+    text-align: center;
+}
+
+.quran-arabic {
+    font-size: 48px;
+    color: #4f1d28;
+    line-height: 2;
+    margin-bottom: 40px;
+    direction: rtl;
+}
+
+.quran-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    max-width: 320;
+    color: #4f1d28;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.quran-source {
+    font-family: 'Manrope', sans-serif;
+    color: rgba(79,29,40,.7);
+    letter-spacing: 2px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+.invitation{
+    background: #F8F4EE;
+    padding: 100px 30px;
+}
+
+.container{
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.invitation h2{
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    font-style: italic;
+    font-weight: 500;
+    color: #6A1E2C;
+    line-height: 1.1;
+    margin-bottom: 35px;
+}
+
+.invite-text{
+    font-family: 'Manrope', sans-serif;
+    font-size: 20px;
+    line-height: 2;
+    color: rgba(106,30,44,.82);
+    margin-bottom: 35px;
+}
+
+.invite-bold{
+    font-family: 'Manrope', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.8;
+    color: #6A1E2C;
+}
+.divider{
+    width: 80px;
+    height: 1px;
+    background: rgba(106,30,44,.25);
+    margin: 25px auto 45px;
+    position: relative;
+}
+
+.divider::after{
+    content: "❦";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background: #F8F4EE;
+    color: #6A1E2C;
+    padding: 0 12px;
+    font-size: 18px;
+}
+.calendar{
+    background:#F8F4EE;
+    padding:100px 25px;
+    text-align:center;
+}
+
+.calendar h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:50px;
+    color:#6A1E2C;
+    font-style:italic;
+    font-weight:500;
+}
+
+.calendar-subtitle{
+    margin-top:18px;
+    margin-bottom:50px;
+    font-family:'Manrope',sans-serif;
+    font-size:18px;
+    color:rgba(106,30,44,.75);
+}
+.calendar-box{
+    max-width:380px;
+    margin:0 auto;
+    background:white;
+    border-radius:20px;
+    padding:35px 25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+}
+
+.calendar-box h3{
+    font-family:'Cormorant Garamond', serif;
+    font-size:42px;
+    color:#6A1E2C;
+    margin:0;
+    font-weight:500;
+}
+
+.calendar-year{
+    font-family:'Manrope', sans-serif;
+    letter-spacing:4px;
+    color:rgba(106,30,44,.7);
+    margin:8px 0 30px;
+}
+
+.weekdays,
+.days{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:12px;
+}
+
+
+
+.days span{
+    width:30px;
+    height:30px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+    border-radius:50%;
+    font-family:'Manrope', sans-serif;
+    color:#6A1E2C;
+    font-size:15px;
+}
+.calendar-box{
+    padding:18px 18px;
+}
+
+.calendar-box h3{
+    font-size:36px;
+}
+
+.days span{
+    width:30px;
+    height:30px;
+    font-size:15px;
+}
+.wedding-day{
+    background:#6A1E2C;
+    color:white !important;
+    font-weight:700;
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    box-shadow:0 6px 18px rgba(106,30,44,.35);
+}
+/* ==========================
+   LOCATION
+========================== */
+
+.location{
+
+    background:#F8F4EE;
+
+    padding:100px 30px;
+
+}
+
+.location h2{
+
+    font-family:'Cormorant Garamond', serif;
+
+    font-size:48px;
+
+    font-style:italic;
+
+    color:#6A1E2C;
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.info-card{
+
+    background:white;
+
+    max-width:420px;
+
+    margin:auto;
+
+    border-radius:20px;
+
+    padding:40px 30px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+
+}
+
+.info-item{
+
+    text-align:center;
+    margin-bottom:35px;
+    position: relative;
+    padding-bottom: 20px;
+
+}
+.info-item::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:0;
+    width:90px;
+    height:1px;
+    background:rgba(106,30,44,.18);
+}
+
+.info-item:last-child{
+    display:none
+
+    margin-bottom:0;
+
+}
+
+.info-item h3{
+
+    font-family:'Cormorant Garamond', serif;
+
+    color:#6A1E2C;
+
+    font-size:32px;
+
+    margin-bottom:12px;
+
+}
+
+.info-item p{
+
+    font-family:'Manrope', sans-serif;
+
+    color:rgba(106,30,44,.82);
+
+    line-height:1.8;
+
+}
+.info-card{
+    position: relative;
+    overflow: hidden;
+}
+
+.olive-decoration{
+    position: absolute;
+    top: -30px;
+    left: -30px;
+    width: calc(100% + 60px);
+    height: calc(100% + 60px);
+    object-fit: cover;
+    pointer-events: none;
+    opacity: .16;
+}
+.map-btn{
+    display:inline-block;
+    margin-top:18px;
+    padding:12px 28px;
+    border:1px solid #6A1E2C;
+    border-radius:50px;
+    color:#6A1E2C;
+    text-decoration:none;
+    font-family:'Manrope', sans-serif;
+    font-size:15px;
+    transition:.3s;
+}
+
+.map-btn:hover{
+    background:#6A1E2C;
+    color:white;
+}
+/* ==========================
+   COUNTDOWN
+========================== */
+
+.countdown{
+
+    background:#F8F4EE;
+
+    padding:100px 30px;
+
+    text-align:center;
+
+}
+
+.countdown h2{
+
+    font-family:'Cormorant Garamond', serif;
+
+    font-size:48px;
+
+    font-style:italic;
+
+    color:#6A1E2C;
+
+    margin-bottom:50px;
+
+}
+
+.countdown-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.time{
+
+    width:110px;
+
+    height:110px;
+
+    background:white;
+
+    border-radius:18px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+    
+    transition: 0.3s;
+
+}
+
+.time span{
+
+    font-size:42px;
+
+    font-weight:600;
+
+    color:#6A1E2C;
+
+    font-family:'Cormorant Garamond', serif;
+
+}
+
+.time p{
+
+    margin-top:8px;
+
+    font-size:15px;
+
+    color:#777;
+
+    font-family:'Manrope', sans-serif;
+
+}
+@media (max-width:768px){
+
+    .countdown h2{
+
+        font-size:38px;
+
+    }
+
+    .time{
+
+        width:80px;
+
+        height:80px;
+
+    }
+
+    .time span{
+
+        font-size:30px;
+
+    }
+
+    .time p{
+
+        font-size:13px;
+
+    }
+    .ending{
+
+    padding:90px 25px;
+
+}
+
+.ending h2{
+
+    font-size:38px;
+
+}
+
+.ending-text{
+
+    font-size:16px;
+
+}
+
+.heart-line{
+
+    width:90px;
+
+}
+
+.ending h3{
+
+    font-size:30px;
+
+}
+
+}
+/* ==========================
+   ENDING
+========================== */
+
+.ending{
+
+    background:#F8F4EE;
+
+    padding:120px 30px;
+
+    text-align:center;
+
+}
+
+.ending h2{
+
+    font-family:'Cormorant Garamond', serif;
+
+    font-size:48px;
+
+    font-style:italic;
+
+    color:#6A1E2C;
+
+    margin-bottom:25px;
+
+}
+
+.ending-text{
+
+    font-family:'Manrope', sans-serif;
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    color:rgba(106,30,44,.8);
+
+    margin-bottom:45px;
+
+}
+
+.ending h3{
+
+    font-family:'Cormorant Garamond', serif;
+
+    font-style:italic;
+
+    font-size:20px;
+
+    font-weight:500;
+
+    color:#6A1E2C;
+
+    margin-top:15px;
+
+}
+/* ==========================
+   REVEAL ANIMATION
+========================== */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+    transition:opacity .9s ease, transform .9s ease;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+.music-btn{
+
+    position:fixed;
+
+    right:20px;
+
+    bottom:20px;
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.9);
+
+    color:#6A1E2C;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    z-index:999;
+
+}
+
+.music-btn:hover{
+
+    transform:scale(1.08);
+
+}
